@@ -50,7 +50,7 @@
   }
 
   /* ---------- Traço do menu acompanha a rolagem ---------- */
-  var ids = ['home', 'sobre', 'projetos', 'contato'];
+  var ids = ['home', 'projetos', 'sobre', 'contato'];
   var links = document.querySelectorAll('.nav-link');
   function setActive(id) {
     for (var i = 0; i < links.length; i++) {
