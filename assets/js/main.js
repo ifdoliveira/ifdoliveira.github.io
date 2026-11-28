@@ -64,10 +64,12 @@
     if (ticking) return; ticking = true;
     window.requestAnimationFrame(function () {
       ticking = false;
-      var cur = 'home', y = window.innerHeight * 0.35;
+           var cur = 'home', y = window.innerHeight * 0.35, best = -Infinity;
       ids.forEach(function (id) {
         var el = document.getElementById(id);
-        if (el && el.getBoundingClientRect().top <= y) cur = id;
+        if (!el) return;
+        var top = el.getBoundingClientRect().top;
+        if (top <= y && top > best) { best = top; cur = id; }
       });
       var d = document.documentElement;
       if (window.innerHeight + (window.pageYOffset || d.scrollTop) >= d.scrollHeight - 6) cur = 'contato';
