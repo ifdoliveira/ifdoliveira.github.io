@@ -52,6 +52,8 @@
   /* ---------- Traço do menu acompanha a rolagem ---------- */
   var ids = ['home', 'projetos', 'sobre', 'contato'];
   var links = document.querySelectorAll('.nav-link');
+  console.log('Seção Sobre:', document.getElementById('sobre'));
+console.log('Link Sobre:', document.querySelector('.nav-link[data-section="sobre"]'));
   function setActive(id) {
     for (var i = 0; i < links.length; i++) {
       var on = links[i].getAttribute('data-section') === id;
